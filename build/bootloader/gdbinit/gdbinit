@@ -1,0 +1,2 @@
+source F:/IOT/build/bootloader/gdbinit/symbols
+source F:/IOT/build/bootloader/gdbinit/connect
