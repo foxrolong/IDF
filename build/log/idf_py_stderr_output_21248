@@ -1,8 +1,0 @@
-Command: F:\IDF\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe F:\IDF\Espressif\frameworks\esp-idf-v5.5.4\tools/idf_monitor.py -p com5 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 F:\IOT\build\IOT_PROJECT_LED_STRIP.elf F:\IOT\build\bootloader\bootloader.elf --force-color -m 'F:\IDF\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'F:\IDF\Espressif\frameworks\esp-idf-v5.5.4\tools\idf.py' '-p' 'com5'
-[0;33m--- esp-idf-monitor 1.9.0 on com5 115200[0m
-[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
-[0m--- 0x403c8700: [0;33m_stext[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
-[0m--- 0x403c8924: [0;33mcall_start_cpu0[0m[0m at [0;32mF:/IDF/Espressif/frameworks/esp-idf-v5.5.4/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
-[1;31m--- Error: GetOverlappedResult failed (PermissionError(13, 'Access is denied.', None, 5))[0m
-[0;33m--- Waiting for the device to reconnect[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m[0m
-[0m
